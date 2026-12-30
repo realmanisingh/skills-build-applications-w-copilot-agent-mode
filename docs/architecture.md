@@ -42,8 +42,8 @@ Record your plan here before editing code.
 
 Record the commands you run and what each failure means.
 
-- Data-tier command: `npm run test:data --prefix octofit-tracker/backend`
-- API command: `npm run test:api --prefix octofit-tracker/backend`
-- Frontend command: `npm test --prefix octofit-tracker/frontend`
-- Backend build command: `npm run build --prefix octofit-tracker/backend`
+- Data-tier command: `npm run test:data --prefix octofit-tracker/backend`- failure due to no user identity, team names, functionality. 
+- API command: `npm run test:api --prefix octofit-tracker/backend` - failure from no logic for creating and listing valid activities. 
+- Frontend command: `npm test --prefix octofit-tracker/frontend` - unable to find elements
+- Backend build command: `npm run build --prefix octofit-tracker/backend`- backend components not built
 - Frontend build command: `npm run build --prefix octofit-tracker/frontend`
